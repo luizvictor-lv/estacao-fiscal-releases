@@ -2,10 +2,12 @@
   "tag": "v0.3.0",
   "motores": {
     "regular": {
-      "linux": "670fc672e61a4cf584f6b0ec8005edd174fc6c3f6a4c14b156ff882add2c0f43"
+      "linux": "670fc672e61a4cf584f6b0ec8005edd174fc6c3f6a4c14b156ff882add2c0f43",
+      "windows": "5c5530f88379674e8b48f416ec83f8938f778f1af58b17b33652c382de9ee719"
     },
     "simples": {
-      "linux": "0353854b842a3dc889efbc59a1f5a68c76bad0b0726395b4778d0d1f2ffdcfa8"
+      "linux": "0353854b842a3dc889efbc59a1f5a68c76bad0b0726395b4778d0d1f2ffdcfa8",
+      "windows": "a5b412c6886f618805ee4ce15d60e4d1e75bd0a4ed58b9b5dcffb4462ad97683"
     }
   }
 }
