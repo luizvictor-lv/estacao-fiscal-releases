@@ -1,31 +1,31 @@
 {
-  "version": "0.3.0",
-  "notes": "Versão 0.3.0",
-  "pub_date": "2026-12-01T02:25:17Z",
+  "version": "0.3.1",
+  "notes": "Motor da Receita 1.7.3 (vigências de dezembro de 2026) e média por mês no Melhor regime",
+  "pub_date": "2026-12-14T20:58:10Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YVVOUmV6TFhYaDBiTEtyMGlBZGxub1FqYzFJbW1aOXk5aHN4azduMHgwamtNNmxBbkdkNWdnVEdVK1JPUkt6TjJiWEh1cWJNYUNmSlpwZ2szaHljbndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkxOTE1CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMApNUVhMaG9oelF0SWJVU3A2YTV2RFZhd3FrLzV5WTFUNmR0VXdJaG5ibUYrSXJxMmZlK3QxTkhSQXNkU2JNTFVjVkdYYjdjV0N2U2hDN1loeGVUNndBUT09Cg=="
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWFtTkZ2Qkhhb2VzVFBqcnc1djlxd2JmeWtIQjJIQUxhcFJNb0w1blE3dE1qbGYvQkVyY0Vxd0NDVFVRb25lZHZYcnNtWkRNM2hJTERvYkNnbUJReWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxODg4CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMQowR2tQeWNML0lZUlM2ZDhMcVlremtpb1dGVzdCNXBMdHR4Tjcwb1U3bm5Qb1JheThBZUswQWtWSFRPam9raWNId1NBd0llZkNMQWEzUXhQT0dlRStEUT09Cg=="
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YVVOUmV6TFhYaDBiTEtyMGlBZGxub1FqYzFJbW1aOXk5aHN4azduMHgwamtNNmxBbkdkNWdnVEdVK1JPUkt6TjJiWEh1cWJNYUNmSlpwZ2szaHljbndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkxOTE1CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMApNUVhMaG9oelF0SWJVU3A2YTV2RFZhd3FrLzV5WTFUNmR0VXdJaG5ibUYrSXJxMmZlK3QxTkhSQXNkU2JNTFVjVkdYYjdjV0N2U2hDN1loeGVUNndBUT09Cg=="
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWFtTkZ2Qkhhb2VzVFBqcnc1djlxd2JmeWtIQjJIQUxhcFJNb0w1blE3dE1qbGYvQkVyY0Vxd0NDVFVRb25lZHZYcnNtWkRNM2hJTERvYkNnbUJReWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxODg4CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMQowR2tQeWNML0lZUlM2ZDhMcVlremtpb1dGVzdCNXBMdHR4Tjcwb1U3bm5Qb1JheThBZUswQWtWSFRPam9raWNId1NBd0llZkNMQWEzUXhQT0dlRStEUT09Cg=="
     },
     "linux-x86_64-deb": {
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWZFUktTT00yZE5rckd6WWtLMklUSDArdGN6WW5OQ0FNcDQvamNseE9WaFR6UExuZTlXNS9iWENZTzFLelVKV3dHclpGZHJncGV2c1JHOFd5SVlNZXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkxOTE1CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjBfYW1kNjQuZGViCXZlcnNpb246MC4zLjAKcTZtMzg4VGNhdDlOT2tsTjZlaDU4NTJJWXkvSkp5eXZ6K2w3ck5xcWxZQ3l1aGYxZTY4QkdOd2lxcDkrcW8vR2t0SHBJY2RGbHNzaWFSUWlFSG1mQlE9PQo="
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWY2bzdhdHBES2dVSkdwM2pKVmxOTEdpc3RNUG9ackt0TTdLeEF3T2Rlc1pVckRvbmZmQ3dJNGZ0bWNKbHQwOUR2OWNhcjU2NHIzbTZCOVhKMHpIZVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxODg3CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjFfYW1kNjQuZGViCXZlcnNpb246MC4zLjEKYi8yWWdVQXhGTnNCbzZwVHJGaWI0TDEwMTFJeHV3MVFoNXZrTmRURkpBNGlCLzJwS3dickpja1JocHZHblZ6aVVDQlpLRmlycFRLejVrbElVS3VLQlE9PQo="
     }
   },
   "downloads": {
     "linux": {
       "arquivo": "EstacaoFiscalRTC_amd64.AppImage",
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_amd64.AppImage",
-      "sha256": "8b95cc73b5721e793125ba0316a3f1f51466d0b925f5895d0c8c2369150b4080"
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_amd64.AppImage",
+      "sha256": "2071c6973ae061373066efe9ec619e8817f9de3718b61afefa48d49adb8b490d"
     },
     "linuxDeb": {
       "arquivo": "EstacaoFiscalRTC_amd64.deb",
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_amd64.deb",
-      "sha256": "6d402ed3660b3b5e3d4143c8dcc6f08a84f05042fea9e414efa511883f66a34c"
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_amd64.deb",
+      "sha256": "6e5877826eee419d622d2b7f500951e498a899e04d6946bba6a95ed679b6df24"
     }
   }
 }
