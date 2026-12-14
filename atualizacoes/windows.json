@@ -1,22 +1,22 @@
 {
-  "version": "0.3.0",
-  "notes": "Versão 0.3.0",
-  "pub_date": "2026-12-01T02:31:01Z",
+  "version": "0.3.1",
+  "notes": "Motor da Receita 1.7.3 (vigências de dezembro de 2026) e média por mês no Melhor regime",
+  "pub_date": "2026-12-14T21:04:58Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWJUd3R5VnhnamluZERHZHFBNWF6MjVnRnFPbkhxSzR4RStNT2lnVGM3QWkwL0FTelEzWStlWGZDbEZLdEoxL3prS2ZCb3hQYWI0TlNTYS9QWkVPd2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyMjU5CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCmo3OFgwSWN4RDVTdW9SeEU5d0pqOUVicG0ya1B4SjdxNXNBTGhRYmZEQlQ2eW5raW8vdnhLRUZMY1hGNDgwNmVDQVRoRDBoR1lEblRsbTFRdlQra0NnPT0K"
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWJLbEEzODdtM2J1VGp2U01ScnlaUE1XbXNjWnErekNGeUtDNHdUV3pBdFRGQWhnY1hQbjRyVGJubUw3MnFLZHBwM3RySFcveHRxSTJEUmZXTDVqUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyMjk1CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xClN6dE1OVDBhSEgrajMwOEZsd3Q2d0xLWTZCVWdlMHBlRWZ1bHo4STIxbmwxelh0RTc4NWZweXVTakVJVnlMUDFQd25wWk1sOXlKTm1IdjNQSFVXdkJBPT0K"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWJUd3R5VnhnamluZERHZHFBNWF6MjVnRnFPbkhxSzR4RStNT2lnVGM3QWkwL0FTelEzWStlWGZDbEZLdEoxL3prS2ZCb3hQYWI0TlNTYS9QWkVPd2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyMjU5CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCmo3OFgwSWN4RDVTdW9SeEU5d0pqOUVicG0ya1B4SjdxNXNBTGhRYmZEQlQ2eW5raW8vdnhLRUZMY1hGNDgwNmVDQVRoRDBoR1lEblRsbTFRdlQra0NnPT0K"
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXczWXZkTkE3YWJLbEEzODdtM2J1VGp2U01ScnlaUE1XbXNjWnErekNGeUtDNHdUV3pBdFRGQWhnY1hQbjRyVGJubUw3MnFLZHBwM3RySFcveHRxSTJEUmZXTDVqUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyMjk1CWZpbGU6RXN0YcOnw6NvIEZpc2NhbCBSVENfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xClN6dE1OVDBhSEgrajMwOEZsd3Q2d0xLWTZCVWdlMHBlRWZ1bHo4STIxbmwxelh0RTc4NWZweXVTakVJVnlMUDFQd25wWk1sOXlKTm1IdjNQSFVXdkJBPT0K"
     }
   },
   "downloads": {
     "windows": {
       "arquivo": "EstacaoFiscalRTC_x64-setup.exe",
-      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.0/EstacaoFiscalRTC_x64-setup.exe",
-      "sha256": "b16a4b431fd0274bfa4dcffab94de2485937a5c4b87c9d6137a307888d0212d9"
+      "url": "https://github.com/luizvictor-lv/estacao-fiscal-releases/releases/download/v0.3.1/EstacaoFiscalRTC_x64-setup.exe",
+      "sha256": "eb8641dec6671b03ac4273874989f3e0558945507fcef5073e3a8cbef494525d"
     }
   }
 }
