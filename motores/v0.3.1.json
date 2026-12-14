@@ -1,0 +1,11 @@
+{
+  "tag": "v0.3.1",
+  "motores": {
+    "regular": {
+      "linux": "450d1e8497d8a3a884d4ed47e905170000955d3328045f3ef4af58b82a118a50"
+    },
+    "simples": {
+      "linux": "0446dc62c2a55155db84853754ed98221f4d1a68ef1f6b9ee4dedaf1ad00fbe2"
+    }
+  }
+}
